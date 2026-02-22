@@ -1,4 +1,4 @@
-name: Test Project
+name: Test Project github runner
 
 on:
   pull_request:
